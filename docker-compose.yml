@@ -1,0 +1,11 @@
+version: "2.3"
+
+services:
+  nginx:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    labels:
+      lagoon.type: nginx
+    ports:
+      - "8080:8080"
